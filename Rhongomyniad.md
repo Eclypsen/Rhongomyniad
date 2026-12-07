@@ -1,4 +1,5 @@
 # The Archive of Our Daily Series
+Discord Link to the home of all this: https://discord.gg/FYvume2esV
 
 ## Table of Contents
 - [Chapter 1: Lore & Essays](#chapter-1-deep-dive-lore--essays)
