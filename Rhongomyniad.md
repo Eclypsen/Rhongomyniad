@@ -2459,6 +2459,7 @@ END OF TRANSCRIPT
 ---
 
 ### Velvet Archive #036 — Persona 5: Makoto Niijima
+*By Kazu*
 
 <details>
 <summary>Click to read</summary>
